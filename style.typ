@@ -58,7 +58,7 @@
   #set par(
     leading: 0.55em, 
     spacing: 0.55em, 
-    first-line-indent: 1.8em, 
+    // first-line-indent: 1.8em, 
     justify: true
   )
 
@@ -68,12 +68,16 @@
   // The Songbirds body text font
   #set text(font: "Overpass", size: 12pt, fill: registration_black)
   #show heading: set block(above: 1.4em, below: 1em)
-
+  #show heading: set text(font: "EB Garamond")
+  
   #show heading.where(level: 1): it => {
-    text(font: "EB Garamond", size: 48pt, fill: cmyk_blue, it.body)
+    text(size: 48pt, fill: cmyk_blue, it.body)
   }
-    #show heading.where(level: 2): it => {
-    text(font: "EB Garamond", size: 18pt, it.body)
+  #show heading.where(level: 2): it => {
+    text(size: 20pt, it.body)
+  }
+  #show heading.where(level: 3): it => {
+    text(size: 16pt, it.body)
   }
 
 

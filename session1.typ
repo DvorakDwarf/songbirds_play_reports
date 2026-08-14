@@ -53,7 +53,9 @@
 )
 
 #align(center)[#heading("Songbirds: Chevalier Play Report #1")]
-== Played on March 23rd, 2026
+== Meta:
+
+dasd
 
 == Included material: Vanilla, GFF, Harpocrates Dossier.
 
@@ -61,11 +63,11 @@
 
 == The report should be read after the hunt description.
 
-== Game pitch:
+== Game pitch: 
 "We've noticed some of our records conflict with reality. Several people we know to live in the town of Petersburg are missing, including the mayor. A human operative has been sent into the town to question the residents only to have witnesses swear up and down they've never heard of those people. The police acknowledge a single missing persons case. 
 SEER predicts this to be the work of a CAT I Spider-type Sin."
 
-== Roster:
+=== Roster:
 - GM: HistidineDwarf
 - P1: Alice (Doll Edit)
 - P2: Timoty (Sorcerer Mother)
@@ -85,12 +87,12 @@ SEER predicts this to be the work of a CAT I Spider-type Sin."
     - Decided to start the player introductions in the van as the laptop illuminates their face for the first time.
     - Mentioned that the driver is an Untouchable, but this never came up again.
     - Party decided to visit the apartment as the "least alarming"(?) option.
-  ], [#displayPlayers(P1, P2, P3, P4) Pressure: 1/6],
+  ], [#displayPlayers(P1, P2, P3, P4)],
   [
     == Scene 1: Outside Apartment
     - Party said they would look into the haunted apartment for the landlady. 
     - Landlady wanted to follow them in as well.
     - Timoty decides to peek in first.
     - Forgot to mention Miller would have smelled the body early.
-  ], [#displayPlayers(P1, P2, P3, P4) Pressure: 1/6]
+  ], [#displayPlayers(P1, P2, P3, P4)]
 )
