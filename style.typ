@@ -12,7 +12,8 @@
 
 // CAIN Color Palette:
 #let cmyk_white = cmyk(white)
-#let cmyk_blue = rgb("#4250a3")
+#let songbirds_blue = rgb("#4250a3")
+#let songbirds_red = rgb("#d22a2b")
 // #let registration_black = cmyk(100%, 100%, 100%, 100%)
 #let registration_black = cmyk(0%, 0%, 0%, 100%)
 
@@ -26,7 +27,7 @@
 // )
 
 #let displayPlayer(player) = [
-  #text(fill: cmyk_blue)[#player.name]: \
+  #text()[#player.name]: \
     *HP* #player.hp/#player.max_hp \
     *Stress* #player.stress/3 \
     #if player.max_armor > 0 [
@@ -38,7 +39,7 @@
 #let displayPlayers(..players) = [
   #grid(
     columns: (1fr, 1fr),
-    gutter: 10mm,
+    gutter: 5mm,
     ..players.map( v =>
       displayPlayer(v)
     )
@@ -58,7 +59,7 @@
   #set par(
     leading: 0.55em, 
     spacing: 0.55em, 
-    // first-line-indent: 1.8em, 
+    first-line-indent: 1.8em, 
     justify: true
   )
 
@@ -71,7 +72,7 @@
   #show heading: set text(font: "EB Garamond")
   
   #show heading.where(level: 1): it => {
-    text(size: 48pt, fill: cmyk_blue, it.body)
+    text(size: 48pt, fill: songbirds_blue, it.body)
   }
   #show heading.where(level: 2): it => {
     text(size: 20pt, it.body)
@@ -80,27 +81,22 @@
     text(size: 16pt, it.body)
   }
 
+  #show link: set text(fill: songbirds_blue, weight: "bold")
+  #show link: it => underline(it)
 
-  #let misc = ("Admin", "mundane", "Setup", "setup", "Teamwork", "scene", "tension", "pressure", "agenda", "KP", "psyche burst", "Host", "Pincushion", "pincushion"
+  #let misc = ("Skill",
     ).map(x => "(\bY\b)".replace("Y", x)).join("|")
 
-  #let roll_type = ("Risky", "Hard", "Impossible", "action roll"
-    ).map(x => "(\bY\b)".replace("Y", x)).join("|")
-
-  #let damage = ("stress", "injury", "affliction", "hook", "execute"
-    ).map(x => "(\bY\b)".replace("Y", x)).join("|")
-
-  #let sin_terms = ("sin", "Sin", "Sins", "blasphemy", "blasphemies", "pathos", "supernatural", "Supernatural", "supernaturally", "sin overflow", "sin mark", "palace", "Spider", "traces", "trace"
+  #let damage = ("stress", "injury", "damage"
     ).map(x => "(\bY\b)".replace("Y", x)).join("|")
 
   // All keywords are bolded regardless of other effect
-  #let keywords = (roll_type, sin_terms, damage, misc).join("|")
+  #let keywords = (damage, misc).join("|")
   #show regex(keywords): it => text(weight: "bold")[#it]
 
   // Color damage and sin terms
-  #show regex(damage): it => text(fill: cmyk_blue)[#it]
-  #show regex(sin_terms): it => text(fill: cmyk_blue)[#it]
-
+  #show regex(damage): it => text(fill: songbirds_red)[#it]
+  
   #set table(
     stroke: (bottom: 0.7pt + black),
   )
