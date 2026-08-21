@@ -58,8 +58,10 @@
 
 #align(center)[#heading("Songbirds: Chevalier Play Report #1")]
 #align(center)[#image("assets/birds_logo.png", width: 20%)]
-
+#align(center)[A game run by HistidineDwarf]
+#linebreak()
 == Meta:
+#linebreak()
 - I am running the prewritten adventure of #link("https://snowttrpg.itch.io/chevalier-a-songbird-adventure")[Chevalier] with some plans after its completion. Expecting the game to run for about three sessions. Perhaps a few more to bring everything to a satisfying conclusion.
 - Google sheets for Lines & Veils, character sheets, and a sheet of character portrait options. Foundry for dice, pictures, music, X-card, etc.
   - I made use of GatlingArt's #link("https://gatlingart.itch.io/100rpgfaces")[100 Medieval RPG Faces] for players to pick a character portrait. It seems to be a hit. I'm also using it for NPC portraits.
