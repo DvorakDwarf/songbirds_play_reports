@@ -61,7 +61,7 @@
 #align(center)[#image("assets/birds_logo.png", width: 20%)]
 
 == Meta:
-- I am running the prewritten adventure of #link("https://snowttrpg.itch.io/chevalier-a-songbird-adventure")[Chevalier] with some plans after its completion. Expecting the campaign to be for about three sessions. Perhaps a few more to bring everything to a satisfying conclusion.
+- I am running the prewritten adventure of #link("https://snowttrpg.itch.io/chevalier-a-songbird-adventure")[Chevalier] with some plans after its completion. Expecting the game to run for about three sessions. Perhaps a few more to bring everything to a satisfying conclusion.
 - Google sheets for Lines & Veils, character sheets, and a sheet of character portrait options. Foundry for dice, pictures, music, X-card, etc.
   - I made use of GatlingArt's #link("https://gatlingart.itch.io/100rpgfaces")[100 Medieval RPG Faces] for players to pick a character portrait. It seems to be a hit. I'm also using it for NPC portraits.
 - Nobody is new to rpgs. 
@@ -70,7 +70,7 @@
 
 == Homerules
 
-- I like having choice, so I let each player roll twice for their Gift/Curse. I framed it as a curse from Death and a gift from Love.
+- I like having more choice, so I let each player roll twice for their Gift/Curse. I framed it as a curse from Death and a gift from Love.
   - If a player wanted a specific Gift/Curse, I said they could have it. As long as they agree to some nebulous cost for defying fate. Nobody took the offer.
 - Less homerule and more inspiration. I use the concept of threats and complications from Cain to guide how I do combat.
 
@@ -150,10 +150,19 @@ Format is
 - Lines & Veils. Foundry showcase. 
 - Several people got typecast by the dice into the sort of characters they might make anyway.
 - Folks got more HP than I expected.
-- Brat. Brat is the youngest of the group and she joined last.
-- Daffodil was a travelling performer and a pro eater. They desperately want to forget something to do with the town where they left their parents. Recalling it led to their first death. Daff and Crow met first out of the group. 
-- Gale's first death came 4 months earlier than anybody else. While studying at Mercy, he learned of the gore arts from an underground sect. The sect is where they met Anastasia, the vampire that demanded Gale's devotion. Anastasia was the one to bring Gale's first death.
-- Crow grew up in an improverished community called "the pit." After leaving it, he became a life-long traveler. Ex-member of a theater troupe. Killed by the Empire for crossing a notable figure. Died without a place to call home. 
+
+Brat was close with her many siblings, so close she learned necromancy when one of them died. It did not go well and Brat along with her collaborating siblings were no longer welcome home. The parents said they put down what became of her revived brother's monstrous form. Brat's first death is a mystery, but it was certainly a murder. She rose from the moon pool with the sleeping powder used to kill her. Brat's first death is the latest of the group and she joined last.
+
+Daffodil was a travelling performer and a pro eater. They desperately want to forget something to do with the town where they left their parents. Recalling it led to their first death. Daff doesn't remember it anymore after waking up in the moon pool. Having a vial of dragon blood and knowledge of Draconic must have something to do with it. Daff and Crow met first out of the group. 
+
+After being sent to study in Mercy by his parents, Gale learned of the gore arts from an underground sect. The sect is where they met Anastasia, the vampire that demanded Gale's devotion. Toxic yuri followed and Gale did not make it out the other end. Anastasia was the one to bring Gale's first death. His death was the earliest, 4 months earlier than anybody else. 
+
+Crow grew up in "the pit." It was a poor upbringing, but one with community. Would have died of illness if not for everybody pitching in. Crow eventually felt the wanderlust to run elsewhere. He became a life-long traveler. A few years in a theater troupe. Killed by the Empire for crossing a notable figure. Died without a place to call home.
+
+#linebreak()
+#linebreak()
+#linebreak()
+
   ], [#displayPlayers(P1, P2, P3, P4)],
   table.cell(colspan: 2)[
 == Aside 'A': Things to Pull On
@@ -165,8 +174,12 @@ Particular things in the backstory I could make use of, by character.
 #par(first-line-indent: 0em)[
   == Brat:
 ]
-- What do folks think of Necromancy? What does Death think about it?
+- Where did the other siblings go?
+- What happened with the monstrous brother?
+- Who killed Brat and why?
+- What do folks think of necromancy? What does Death think about it?
 - Player is into Fullmetal Alchemist. Same.
+  - Forbidden magic, understandable magic, conspiracy, all that.
 
 #par(first-line-indent: 0em)[
   == Daffodil:
@@ -181,7 +194,7 @@ Particular things in the backstory I could make use of, by character.
 ]
 - Studied in Mercy.
 - Learned gore arts from an underground sect in college.
-- Anastasia, Gale's vampiric murderer. Gale has her "vampire gloves."
+- Anastasia, Gale's vampiric murderer. Gale has stolen her "vampire gloves."
 - Lack of connections, except for Anastasia. As her grace likes it. 
 
 #par(first-line-indent: 0em)[
@@ -201,6 +214,7 @@ Particular things in the backstory I could make use of, by character.
 - Daff gets the locket. The refugees are represented by Frankie. A farmhand and the brother of Bishop Fox. I changed the request from leaving this locket with the NPC's husband to finding NPC's brother, the bishop. Fox is missing. 
 - The mother approaches Brat with the teddy bear and the request to find her son. Brat just slaps it to the ground and gets a concerned Crow to try to salvage the situation.
 - Daff picks up the bear.
+- Gale asks some questions.
 - The refugees say they will try to stay at the town of Fortitude. I asked Daff's player if they would like Fortitude to be the town of their backstory and they agreed.
   - I intend to name larger towns based on virtues, like Mercy. 
 - The gang sees the burning building and proceeds to Chevalier.
@@ -226,7 +240,8 @@ Particular things in the backstory I could make use of, by character.
 - Gale heads into the building to pick up the song. Roll 1d10. "Green Teeth, Red Claws"
 - The dogs run out of the water and attack. REF test by Daff. Success. Splits one wolf in two with a battle-axe. This is when they confirm the wolves are quite wimpy and have 1hp. I say Thomas can fire at a separate target and he kills another dog.
 - Dog jumps at Daff's throat. -3hp. #{P2.hp -= 3}
-- Eventually one of the dogs pulls back and starts howling and thumping the ground with its hindlegs to call on more dogs. It is not successfully stopped by the next songbird and the gang decides they got what they wanted and it's time to hoof it. 
+- Eventually one of the dogs pulls back and starts howling and thumping the ground with its hindlegs to call on more dogs. It is not successfully stopped by the next songbird. 
+- The gang decides they got what they wanted and it's time to hoof it. 
   ], [#displayPlayers(P1, P2, P3, P4)],
     [
 == Scene 4: Dogretreat

@@ -84,7 +84,7 @@
   #show link: set text(fill: songbirds_blue, weight: "bold")
   #show link: it => underline(it)
 
-  #let misc = ("Skill", "song"
+  #let misc = ("Skill", "song", "montage"
     ).map(x => "(\bY\b)".replace("Y", x)).join("|")
 
   #let damage = ("stress", "injury", "damage", "*hp"
