@@ -84,10 +84,10 @@
   #show link: set text(fill: songbirds_blue, weight: "bold")
   #show link: it => underline(it)
 
-  #let misc = ("Skill", "song", "montage", "light"
+  #let misc = ("Skill", "song", "montage",
     ).map(x => "(\bY\b)".replace("Y", x)).join("|")
 
-  #let damage = ("stress", "injury", "damage", "*hp"
+  #let damage = ("stress", "injury", "*hp"
     ).map(x => "(\bY\b)".replace("Y", x)).join("|")
 
   // All keywords are bolded regardless of other effect

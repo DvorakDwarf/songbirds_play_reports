@@ -66,7 +66,7 @@ Before this session, Gale's player asked whether we are using darkness rules as 
 
 I read that itch.io comment about there being supposed to be changes to darkness involving some Open Maw©. The pdf was updated afterwards but not to include that ;( 
   
-  I still wanna see it.
+I still wanna see it.
 
 #linebreak()
 
@@ -149,8 +149,8 @@ Format is
 - The dogs are still moving about the cathedral. How to enter?
 - Brat wants to summon a skeleton and have it distract the dogs.
 - In the looting stage I described one of the gems being in a ring on a bitten-off finger. Gale uses "red strings" to find the owner. A man behind the building. 
-- Brat says she can reunite the dead guy with his husband if he pledges loyalty to her. We enterpreted the necromancer ability that Brat can keep the soul with her in this case. Maybe find a body for it later. 
-- The guy agrees. His skeleton pops out of his body and runs near the crowd of dogs like a walking chew toy. It was some sort of check and a success. He does not survive. 
+- Brat says she can reunite the dead guy with his husband if he pledges loyalty to her. We interpreted the necromancer ability that Brat can keep the soul with her in this case. Maybe find a body for it later. 
+- The guy agrees. His skeleton pops out of his body and runs near the crowd of dogs like a walking chew toy. It was some sort of check and a success. His body does not survive. 
 - Brat claimed some guy's eternal soul but she forgot to ask his name.
 
   ], [#displayPlayers(Brat, Daff, Gale, Crow)],
@@ -159,7 +159,49 @@ Format is
 
 == Scene 4: Entering the Cathedral
 - The gang checks out the cathedral and decides to go through the back door. 
+- Around the back they see that down the hill is a group of people from the Pit. Somebody that Crow recognizes.
+#linebreak()
+Q: "They stick out like a sore thumb. What about their appearance gives away they are from the Pit and the worker's union they are with?"
+#linebreak()
+A: "Their clothing is stressed. Colorful rags. Everybody in the group has a red piece of cloth somewhere on their body, representing a union Crow hasn't seen before he left. Must be new"
 
+#linebreak()
+
+- I say the party can either go talk to them or enter the Cathedral. They decide to enter.
+- The back door is locked but not barricaded. Gale asks if there is a mat or something else to hide a key under. I think it's funny and say there are 40 near-identical keys under a rock. Trying them all might mean the dogs come back.
+- Crow's body "fits into spaces it does not belong" so he slides his hand into a gap in the door and unlock it from the inside. An eerie lack of cracking bone.
+
+  ], [#displayPlayers(Brat, Daff, Gale, Crow)],
+  [
+
+== Scene 5: Bishop's Room
+- Scattered papers on the desk. Bookshelf with very old books and a piece of paper used as bookmark.
+- The old books are on summoning. As soon as the book is opened, Brat's eyes gravitate to the contents. "That word which is written in the golden blood of a creature from the world where Love yet breathes can never be made false"
+  - I finished a game called Tyrion Cuthbert and I thought a concept from near the end of the game would make a fun magic item.
+- The piece of paper used as bookmark is a drawing. Many-mouthed fox. All are grinning except for the maw with a frowny expression. A conceptually grim creature but it's doodled pretty cutely. A few hearts drawn about.
+- Daff sits down on the bishop's bed and notices residual supernatural vibes. No monster under the bed. 
+- Find a picture of the bishop
+- While looking around, Crow notices a piece of gauze taped to the back of Gale's neck that was not there before. Crow points it out. It's news to Gale too.
+- Taking it off, the other side of the gauze is bloody from covering two punctures. Gale takes 1d10 damage and adds a Blood Memory to his inventory as the pain of it finally hits Gale.
+  - The new bite complements the old scars nicely.
+- By way of a test, Crow identifies the now obvious vampire bite happened last night.
+- Could spend more time to find out more about the books. Gang decides not to.
+  ], [#displayPlayers(Brat, Daff, Gale, Crow)],
+
+  [
+
+== Scene 6: Big Dog
+- Scattered papers on the desk. Bookshelf with very old books and a piece of paper used as bookmark.
+- The old books are on summoning. As soon as the book is opened, Brat's eyes gravitate to the contents. "That word which is written in the golden blood of a creature from the world where Love yet breathes can never be made false"
+  - I finished a game called Tyrion Cuthbert and I thought a concept from near the end of the game would make a fun magic item.
+- The piece of paper used as bookmark is a drawing. Many-mouthed fox. All are grinning except for the maw with a frowny expression. A conceptually grim creature but it's doodled pretty cutely. A few hearts drawn about.
+- Daff sits down on the bishop's bed and notices residual supernatural vibes. No monster under the bed. 
+- Find a picture of the bishop
+- While looking around, Crow notices a piece of gauze taped to the back of Gale's neck that was not there before. Crow points it out. It's news to Gale too.
+- Taking it off, the other side of the gauze is bloody from covering two punctures. Gale takes 1d10 damage and adds a Blood Memory to his inventory as the pain of it finally hits Gale.
+  - The new bite complements the old scars nicely.
+- By way of a test, Crow identifies the now obvious vampire bite happened last night.
+- Could spend more time to find out more about the books. Gang decides not to.
   ], [#displayPlayers(Brat, Daff, Gale, Crow)],
 
 [
