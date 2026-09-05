@@ -62,12 +62,19 @@
 #linebreak()
 == Meta:
 #linebreak()
-- I am running the prewritten adventure of #link("https://snowttrpg.itch.io/chevalier-a-songbird-adventure")[Chevalier] with some plans after its completion. Expecting the game to run for about three sessions. Perhaps a few more to bring everything to a satisfying conclusion.
-- Google sheets for Lines & Veils, character sheets, and a sheet of character portrait options. Foundry for dice, pictures, music, X-card, etc.
-  - I made use of GatlingArt's #link("https://gatlingart.itch.io/100rpgfaces")[100 Medieval RPG Faces] for players to pick a character portrait. It seems to be a hit. I'm also using it for NPC portraits.
-- Nobody is new to RPGs. 
-- I am new to OSR. The games I've run up to this point were Lancer, Cain, and Mothership. I've seen Mothership be described as OSR, but I haven't done a dungeon crawl of any kind, nor experienced any of the associated rulings like the Golden Rule about time. 
-- I have played with each of the players before, but only two have talked to each other before.
+
+My intention for the play reports is to share my notes in hopes of being helpful to any folks that want to play Songbirds, or the module of Chevalier specifically. To show how the game plays, to share some opinions from playing it. I will work to include the damage after encounters in my party and the various player decisions. 
+
+I am not running the module exactly the way it's written. I like to add things based on the characters the players create. Don't like a meat grinder style of play where the characters are interchangeable. May be more trad than OSR in that respect.
+
+#linebreak()
+
+I am running the prewritten adventure of #link("https://snowttrpg.itch.io/chevalier-a-songbird-adventure")[Chevalier] with some plans after its completion. Expecting the game to run for about three sessions. Perhaps a few more to bring everything to a satisfying conclusion.
+
+Google sheets for Lines & Veils, character sheets, and a sheet of character portrait options. Foundry for dice, pictures, music, X-card, etc. I made use of GatlingArt's #link("https://gatlingart.itch.io/100rpgfaces")[100 Medieval RPG Faces] for players to pick a character portrait. It seems to be a hit. I'm also using it for NPC portraits.
+Nobody is new to RPGs, but we are mostly new to OSR. The games I've run up to this point were Lancer, Cain, and Mothership. I've seen Mothership be described as OSR, but I haven't done a dungeon crawl of any kind, nor experienced any of the associated rulings like the Golden Rule about time. 
+
+I have played with each of the players before, but only two have talked to each other before.
 
 == Homerules
 

@@ -120,10 +120,10 @@ Format is
 
 == Scene 1: Burglar Awareness Week
 - Describe what everybody did for a week of in-game time.
-  - If you play biweekly, do people recover 14hp instead of 7hp? I guess it's not a massive difference.
+  - If you play biweekly, people recover 14hp instead of 7hp? I guess it's not a massive difference.
 - Gang decides to loot the town. 
 - Looting the whole town would be a tier 2 treasure. The gems would come from family heirlooms and such.
-- Brat rolls the cleptomaniac rolls. 90 coins and 10 cat's eyes gems (30c each). Cat's eyes are described as gems used in marriage necklaces, so I say the gems come from marriage necklaces and rings. 
+- Brat rolls the kleptomaniac rolls. 90 coins and 10 cat's eyes gems (30c each). Cat's eyes are described as gems used in marriage necklaces, so I say the gems come from marriage necklaces and rings. 
 - Daff is against it and doesn't take a cut of the gems. Otherwise the goods are split evenly.
 - The town has a pub with a section of rocking chairs around the only radio in town. It's playing some radio play. 
 - The players are aware they'll need light, so they break the chairs for wood and find a lamp with some fuel. The makeshift torches are 3 light and the lantern is another 3. Crow and Daff take 3 each. 
@@ -191,23 +191,65 @@ A: "Their clothing is stressed. Colorful rags. Everybody in the group has a red 
   [
 
 == Scene 6: Big Dog
-- Scattered papers on the desk. Bookshelf with very old books and a piece of paper used as bookmark.
-- The old books are on summoning. As soon as the book is opened, Brat's eyes gravitate to the contents. "That word which is written in the golden blood of a creature from the world where Love yet breathes can never be made false"
-  - I finished a game called Tyrion Cuthbert and I thought a concept from near the end of the game would make a fun magic item.
-- The piece of paper used as bookmark is a drawing. Many-mouthed fox. All are grinning except for the maw with a frowny expression. A conceptually grim creature but it's doodled pretty cutely. A few hearts drawn about.
-- Daff sits down on the bishop's bed and notices residual supernatural vibes. No monster under the bed. 
-- Find a picture of the bishop
-- While looking around, Crow notices a piece of gauze taped to the back of Gale's neck that was not there before. Crow points it out. It's news to Gale too.
-- Taking it off, the other side of the gauze is bloody from covering two punctures. Gale takes 1d10 damage and adds a Blood Memory to his inventory as the pain of it finally hits Gale.
-  - The new bite complements the old scars nicely.
-- By way of a test, Crow identifies the now obvious vampire bite happened last night.
-- Could spend more time to find out more about the books. Gang decides not to.
+- Daff could sense some big supernatural pulses coming from inside the worship room. 
+- Looking in they find the dire wolf. One maw is singing a song. Gale asks if it's magical, it is. Unknown effect. This is not followed up on.
+- Discuss what to do
+- Gale wants to grab the key around its neck. I say on success he gets it and on failure the wolf gets a first bite. Success
+- Based on the description in the module, I say that getting through the sinkhole without getting its attention is risky. Party decides to jump the wolf while it's asleep.
+- Daff destroys one of its heads in one swing (it rolled 1hp for head) 
+- I reveal this thing attacks for 3d10 damage. Many "ooh"s and "aah"s were had.
+  - I was planning on having the damage decrease if the head or limbs health pool is destroyed, but looking at everybody's health I decided against it.
+- Won't be describing every attack here. I'll just update damage as much as I can remember. 
+- Brat has a near miss. Bargain a successful hit for the wolf attacking Brat next, with roll-over damage. 
+- Wolf picks Crow up and throws him out the window and towards Pit folk. 
+  - Should have thrown somebody who did not speak Communist.
+- Gale takes a stress and sees a silhouette near the top of one of the stained-glass windows. They write "delicious blood :)" on the window and leave. Crow sees them on the flight out.
+- Overkill seems to be a recurring theme with Daff. They do way more damage than necessary and end up hacking away at the wolf long after they are dead.
+- The whole fight lasted about a round and a half.
+#{
+  Brat.hp = 9
+  Crow.hp = 1
+
+  Brat.stress = 1
+  Daff.stress = 1
+  Gale.stress = 1
+}
+  ], [#displayPlayers(Brat, Daff, Gale, Crow)],
+
+  [
+
+== Scene 7: Pit Folk
+
+- Crow comes back with the folks from the Pit. They are cordial but busy. 
+- River, the one doing most of the talking, they say they were given intel this cathedral might have artifacts of Love. Something they need.
+- Tell of a special set of knuckledusters on the level below that Crow might like. 
+- River takes a too-long glance at the bit of Gale's vampire gloves that pop out of a pocket.
+- Pit crew takes over the bishop's room.
+  ], [#displayPlayers(Brat, Daff, Gale, Crow)],
+
+  [
+
+== Scene 8: Taking the Dire Wolf's Soul
+
+- Crow wants to use the ritual dagger to store the dire wolf's soul
+- Gang decides the only one who has used the ritual dagger before was Gale, based on seniority. 
+- I say the ritual of storing a soul in the dagger is varied and personal to each songbird.
+- Crow thrusts the dagger into the wolf's heart and lets it match the body's temperature. When it feels like enough time, he takes it out. Success. 
+- Crow checks out how the dogs outside react. They order themselves into mostly orderly rows. They are laying down, like they are waiting for somebody to come back. 
+- Gang leaves before #text(fill: songbirds_blue)[*dungeon blues*] kick in.
   ], [#displayPlayers(Brat, Daff, Gale, Crow)],
 
 [
 == Final Thoughts
-- asdasdad
-  ], [#displayPlayers(Brat, Daff, Gale, Crow)],
+- Should have done some complications or threats (Cain) in the dire wolf fight to spice it up. 
+- Players felt the fight was brutal. Not really something that will carry over based on the rule of healing one stress per session. Could use being more mean.
+- I like having one grand enemy with multiple actions over many small enemies.
+- In theory the dogs outside should have been trying to flood in once dire wolf fight started
+- I completely forgot about Thomas.
+- Crow is left with one HP and players joke about slapping him for 1hp so he heals fully by the start of the next session.
+- I don't think I like a health bar like stress here without some sort of effect from it.
+  - Lancer structure can be wacky but at least you dread every lost structure and not just the last HP.
+  ], [#displayPlayers(Brat, Daff, Gale, Crow)],  
 )
 
 == New Rulings

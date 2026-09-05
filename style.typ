@@ -87,7 +87,7 @@
   #let misc = ("Skill", "song", "montage",
     ).map(x => "(\bY\b)".replace("Y", x)).join("|")
 
-  #let damage = ("stress", "injury", "*hp"
+  #let damage = ("injury", "*hp"
     ).map(x => "(\bY\b)".replace("Y", x)).join("|")
 
   // All keywords are bolded regardless of other effect
