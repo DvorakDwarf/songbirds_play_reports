@@ -62,7 +62,7 @@
 #linebreak()
 == Meta:
 #linebreak()
-I had one hour of prep just before the session and whatever I had ready since last time.
+I had one hour of prep just before the session and whatever I had ready since last time. I'm tired and not grammar-checking this.
 
 #linebreak()
 
@@ -139,7 +139,7 @@ Slapstick ensues.
 
 Brat uses the fox doodle bookmark from last session to make a little string and pull the book open from a distance. The book doesn't hurt anybody, but destroys the paper string. The same trick is attempted, but the book is opened with its spine up and the face to the ground. The book is flown up in recoil and after sliding around the ceiling, it embeds itself into the stone and closes up. 
 
-With the knowledge of book propulsion, a last plan is devised. Brat and Crow take the blanket off of bishop's bed and hold it up between them. Daff carefully it opens with the spine facing the blanket, such that the book's recoil will leave it open and stuck to the blanket. It is successful. For easier reading, Gale uses his skeleton key to unlock a magical lock on it and let the book be read without further explosions.
+With the knowledge of book propulsion, an ultimate plan is devised. Brat and Crow take the blanket off of bishop's bed and hold it up between them. Daff carefully opens it with the spine facing the blanket, such that the book's recoil will leave it open and pinned to the blanket. It is successful. For easier reading, Gale uses his skeleton key to unlock a magical lock on it and let the book be read without further explosions.
 
 It's a deep study into summoning. There is much to be learned from it, but from flipping through it, the gang is able to quickly pick up one summoning ritual. It describes a fox similar to the one that the bishop lovingly doodled. I used a summon from Robins (https://ahcoffeebeans.itch.io/robins), a Songbirds hack. Lovely stuff. The summon's given title is "fuck your entire life you piece of shit scumbag-- rot in hell, she/her"
 
@@ -148,42 +148,63 @@ It's a deep study into summoning. There is much to be learned from it, but from 
   [
 
 == Scene 4: Made a Stone Flinch
-- 
 
-  ], [#displayPlayers(Brat, Daff, Gale, Crow)],
+Note: It's been months since I visited this document. Going further, notes will be sparse
+
+Party entered the bell tower. I editorialized and pointed out the 6 random torches in a pile feel "out of place." Spotting one of the gargoyles, Gale (I think) decided to throw a stone at one of them for fun. The statue blinked. Brief combat. 
+
+Found the kid. Gave them the teddy. They returned to the village.
+
+  ], [],
   [
 
-== Scene 5: 
+== Scene 5: The Vines
 
-  ], [#displayPlayers(Brat, Daff, Gale, Crow)],
+No fear. Crow saw a shiny set of magic knuckle dusters and instantly went to grab it. A couple party members get strangled, but it's not difficult. The knuckle dusters are sentient and furry like a rat. "Rat King's humble servant." Damage of a heavy weapon while being considered 1 handed for the purpose of holding a torch. Demands peculiar meals sometimes. Hopefully not your fingers. 
 
-  [
+Skipped the rug encounter. Enough combat for now.
 
-== Scene 6: 
-
-  ], [#displayPlayers(Brat, Daff, Gale, Crow)],
-
-  [
-
-== Scene 7: 
-
-  ], [#displayPlayers(Brat, Daff, Gale, Crow)],
+  ], [],
 
   [
 
-== Scene 8: 
+== Scene 6: Negotiation and the Femur Thief
 
-  ], [#displayPlayers(Brat, Daff, Gale, Crow)],
+Meet the princess and the skeleton guard. Brat gets mind controlled to help. Gang shakes her out of it. Nobody is fighting, but the gang has been soured on helping the princess.
+
+To get more details about the situation, Daff started flirting with the big-ass skeleton. Their player had a bad internet connection but somehow it fixed itself just long enough for everybody to hear Daff brush against it's femur or something, then break again. 
+
+The gang ended up locking up the door in front of the princess. As a final fuck-you, fade to black as Daff manages to steal both femurs from the big-ass skeleton. They would go on to use it for bone broth which reappeared pretty much for the rest of the campaign. 
+
+  ], [],
 
 [
 == Final Thoughts
 - I asked the players which threads they'd like to follow when we keep playing after the module. They mentioned more or less all of them. I am flattered, but lacking in direction.
 - I made up the blowing-up book just before the session and it seems to have been a hit.
-  ], [#displayPlayers(Brat, Daff, Gale, Crow)],  
+  ], [],  
 )
 
 == New Rulings
 - None
+
+== Thoughts after a full campaign
+
+It's been months since this session and we completed a 9 session campaign. I learned a bunch, it was fun. 
+
+The combat left something to be desired. I generally tried to avoid it. There were not a lot of fun decisions to make. Avoiding it also meant any rewards that ought to help with combat didn't feel impactful. It also felt like the Songbirds are actually quite tanky, way more than I thought. Without Massive Damage it's hard to kill one. And if they do die, they have an iron coin to respawn. One time there was almost a death, but frankly it happened because the gang was being a little dumb and overconfident. I should have been more deadly. Maybe damage ought to roll over when you get stress. I need to be like twice as deadly as I think I should be...
+
+Now the world and everything implied by the book is wonderful. I loved thinking about how this world would work and making it my own. I added that around Mercy there are logistic hub "towns" with big 2-rail track trains going back and forth to feed The City. By any irl measure they are cities, but only Mercy has the honor of being called one. These hubs are of more manageable size in terms of campaign scope but still offer enough civilization. Nomenclature is different virtues, like Fortitude. Muckraking era pictures for vibes of the "towns". 
+
+In other news, Gore arts are fucking rad. 
+
+My players had fun with a magic system I made. Gang can loot special ink with which you can complete very specific magical sentences like "All under the sun is [blank]." Underground, you can draw a sun on the ceiling and then complete the sentence to have an effect depending on the interpretation. Completing it with "well" made the gang fall into a literal well. I think everybody thought about how they would fool a wish-granting genie or something, and it caused a lot of fun interactions. The bad guys have access to it and can write something like "all under the sun is compliant," which then means the players can think of ways to be maliciously compliant. There was also "[Verb] no evil" and "Where there is a [blank] there is a way." Idea came from wanting to do hard magic (I KNOW about the Discourse. Whatever you call FMA or Witch Hat Atelier magic, I like it) and sentences seemed like the best adoption into TRPG media.
+
+I think I got the hang of making dungeons, and many things can be thought of as a dungeon. It's also the first time I've really improvised a campaign without a module, for the six sessions after this one. 
+
+Perhaps there is more OSR stuff in my future, but I can hear Blades in the Dark calling my name.  
+
+#pagebreak()
 
 = Art
 
