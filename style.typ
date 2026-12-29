@@ -1,16 +1,3 @@
-// Red Blas: #f20d0d
-// Orange Blas: #ff9b0e
-// Blue Blas: #0d79f2
-// Purple Blas: #9f00ff
-// Ogre: #0d79f2
-// Idol: #e40df2
-// Hound: #ff0808
-// Centipede: #9f00ff
-// Toad: #f2af0d
-// Lord: #91ffef
-// Information provided by @shiftingwalls in https://discord.com/channels/1269327806836375612/1376193860803231858.
-
-// CAIN Color Palette:
 #let cmyk_white = cmyk(white)
 #let songbirds_blue = rgb("#4250a3")
 #let songbirds_red = rgb("#d22a2b")
